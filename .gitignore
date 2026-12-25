@@ -1,0 +1,18 @@
+# Local experiments and model assets
+__pycache__/
+.venv/
+.env
+*.pth
+*.pt
+*.ckpt
+*.h5
+Server/*.jpg
+Server/*.jpeg
+Server/*.png
+Server/*testing.csv
+Server/*-adminsdk*.json
+Server/*AccountKey*.json
+CNN/data/
+CNN/weights/
+Server/*-768x768/
+Server/*-winning-models/
